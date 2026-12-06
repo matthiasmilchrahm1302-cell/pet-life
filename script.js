@@ -22,6 +22,11 @@ function confirmAnimal() {
         return;
     }
 
+    if (localStorage.getItem("pet")) {
+        alert("Du hast bereits ein Starter-Tier!");
+        return;
+    }
+
     localStorage.setItem("pet", selectedAnimal);
     localStorage.setItem("petEmoji", selectedEmoji);
     localStorage.setItem("coins", "100");
