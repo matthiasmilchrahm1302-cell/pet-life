@@ -11,8 +11,8 @@
 
 body {
     font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
-    background: #fff4dc;
-    color: #49372b;
+    background: #fff5df;
+    color: #573d2b;
     text-align: center;
     min-height: 100vh;
 }
@@ -20,41 +20,138 @@ body {
 /* KOPFBEREICH */
 
 header {
-    background: #ffcf52;
+    position: relative;
+    background: #ffda60;
     padding: 25px 15px;
-    border-bottom: 5px solid #e8a82d;
+    border-bottom: 5px solid #e8ad35;
 }
 
 header h1 {
-    font-size: 38px;
+    font-size: 40px;
     color: #70451f;
-    margin-bottom: 5px;
 }
 
-header p {
-    font-size: 16px;
+/* ANMELDEN BUTTON */
+
+.login-button {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+    background: #fffdf7;
+    color: #70451f;
+    padding: 12px 22px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 0 #d99529;
+    transition: 0.2s;
+}
+
+.login-button:hover {
+    background: #fff0c7;
+    transform: translateY(-2px);
 }
 
 /* HAUPTBEREICH */
 
 .pet-room {
     width: 92%;
-    max-width: 800px;
-    margin: 30px auto;
-    padding: 25px;
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 30px 20px;
     background: #fffdf7;
-    border: 4px solid #e8c58a;
+    border: 3px solid #edcf9b;
     border-radius: 25px;
-    box-shadow: 0 7px 0 #e8c58a;
+    box-shadow: 0 6px 0 #e8c58a;
 }
 
 h2 {
+    font-size: 26px;
     margin: 18px 0;
-    font-size: 25px;
+}
+
+p {
+    margin: 12px 0;
+    font-size: 16px;
 }
 
 h3 {
-    margin-bottom: 18px;
+    margin: 8px 0;
+}
+
+/* STARTER-TIER AUSWAHL */
+
+.animal-selection {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 18px;
+    max-width: 750px;
+    margin: 30px auto;
+}
+
+.animal {
+    background: #fff0c7;
+    border: 3px solid #edcf9b;
+    border-radius: 20px;
+    padding: 20px 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.animal span {
+    display: block;
+    font-size: 55px;
+    margin-bottom: 8px;
+}
+
+.animal h3 {
+    font-size: 18px;
+}
+
+.animal:hover {
+    background: #ffe2a0;
+    border-color: #e6a52e;
+    transform: translateY(-4px);
+}
+
+.animal.selected {
+    background: #ffe2a0;
+    border: 4px solid #e6a52e;
+    box-shadow: 0 4px 0 #d99529;
+}
+
+/* AUSGEWÄHLTES TIER */
+
+#selected {
+    margin: 30px 0 20px;
+    font-size: 25px;
+}
+
+/* BUTTONS */
+
+button {
+    background: #ffbd45;
+    color: #573719;
+    border: none;
+    border-radius: 15px;
+    padding: 15px 25px;
+    margin: 8px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #d99529;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #ffcf6e;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #d99529;
 }
 
 /* LOGIN UND REGISTRIERUNG */
@@ -74,7 +171,6 @@ input {
 
 input:focus {
     border-color: #e6a52e;
-    box-shadow: 0 0 5px #e6a52e;
 }
 
 #message {
@@ -88,7 +184,7 @@ hr {
     border: 1px solid #e8c58a;
 }
 
-/* OBERE SPIELLEISTE */
+/* SPIELLEISTE */
 
 .game-topbar {
     display: flex;
@@ -120,12 +216,10 @@ hr {
     text-decoration: none;
     font-weight: bold;
     box-shadow: 0 4px 0 #d99529;
-    transition: 0.15s;
 }
 
 .shop-button:hover {
     background: #ffcf6e;
-    transform: translateY(-2px);
 }
 
 /* HAUSTIERZIMMER */
@@ -162,8 +256,6 @@ hr {
     margin: auto;
 }
 
-/* KLEIDUNG */
-
 #clothing {
     position: absolute;
     top: 15px;
@@ -173,15 +265,7 @@ hr {
     pointer-events: none;
 }
 
-/* MÜNZEN */
-
-#coins {
-    color: #d28a00;
-    font-weight: bold;
-    font-size: 22px;
-}
-
-/* STATUSANZEIGEN */
+/* BEDÜRFNISSE */
 
 .stats {
     margin: 30px auto;
@@ -228,37 +312,10 @@ progress::-moz-progress-bar {
     border-radius: 20px;
 }
 
-/* PFLEGEBEREICH */
+/* PFLEGE */
 
 .care-buttons {
     margin: 25px auto;
-}
-
-/* ALLE BUTTONS */
-
-button {
-    background: #ffbd45;
-    color: #573719;
-    border: none;
-    border-radius: 15px;
-    padding: 14px 22px;
-    margin: 7px;
-    font-family: inherit;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    box-shadow: 0 4px 0 #d99529;
-    transition: 0.15s;
-}
-
-button:hover {
-    background: #ffcf6e;
-    transform: translateY(-2px);
-}
-
-button:active {
-    transform: translateY(2px);
-    box-shadow: 0 2px 0 #d99529;
 }
 
 /* SHOP */
@@ -289,21 +346,30 @@ button:active {
     object-fit: contain;
 }
 
-.shop-item h3 {
-    margin: 10px 0;
-}
+/* HANDY */
 
-/* HANDY-ANSICHT */
-
-@media (max-width: 500px) {
-
+@media (max-width: 600px) {
     header h1 {
-        font-size: 30px;
+        font-size: 29px;
+    }
+
+    .login-button {
+        position: static;
+        display: inline-block;
+        margin-top: 12px;
     }
 
     .pet-room {
         width: 94%;
         padding: 15px;
+    }
+
+    .animal-selection {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .animal span {
+        font-size: 42px;
     }
 
     .pet-container {
