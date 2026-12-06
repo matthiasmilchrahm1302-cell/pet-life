@@ -6,15 +6,20 @@ let energy = 80;
 
 let pet = localStorage.getItem("pet") || "Hund";
 let emoji = localStorage.getItem("petEmoji") || "🐶";
+let coins = Number(localStorage.getItem("coins") || 100);
+
+let equipped = localStorage.getItem("equipped") || "";
 
 document.getElementById("pet").textContent = emoji;
 document.getElementById("petName").textContent = pet;
+document.getElementById("clothing").textContent = equipped;
 
 function updateStats() {
     document.getElementById("hunger").value = hunger;
     document.getElementById("happiness").value = happiness;
     document.getElementById("clean").value = clean;
     document.getElementById("energy").value = energy;
+    document.getElementById("coins").textContent = coins;
 }
 
 function feedPet() {
