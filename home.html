@@ -4,12 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>PET LIFE – Mein Haustier</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- KOPFBEREICH -->
     <header>
         <h1>🐾 PET LIFE</h1>
         <p>Dein Haustier. Dein Abenteuer.</p>
@@ -17,19 +20,44 @@
 
     <main class="pet-room">
 
+        <!-- OBERE SPIELLEISTE -->
+        <div class="game-topbar">
+
+            <div class="coin-display">
+                🪙 <span id="coins">100</span>
+            </div>
+
+            <div class="top-buttons">
+                <a href="shop.html" class="shop-button">
+                    🛍️ SHOP
+                </a>
+
+                <button onclick="logout()">
+                    Abmelden
+                </button>
+            </div>
+
+        </div>
+
+        <!-- HAUSTIER -->
         <h2>Mein Haustierzimmer</h2>
 
         <div class="pet-container">
+
             <div id="pet">🐶</div>
+
             <div id="clothing"></div>
+
         </div>
 
         <h2 id="petName">Mein Haustier</h2>
 
-        <p>🪙 Münzen: <span id="coins">100</span></p>
+        <p>Was möchtest du heute mit deinem Haustier machen?</p>
 
+        <!-- STATUS -->
         <section class="stats">
-            <h3>Gesundheit und Bedürfnisse</h3>
+
+            <h3>❤️ Bedürfnisse</h3>
 
             <div class="stat">
                 <label>🍖 Hunger</label>
@@ -50,26 +78,36 @@
                 <label>⚡ Energie</label>
                 <progress id="energy" value="80" max="100"></progress>
             </div>
+
         </section>
 
+        <!-- PFLEGE -->
         <section class="care-buttons">
-            <h3>Was möchtest du machen?</h3>
 
-            <button onclick="feedPet()">🍖 Füttern</button>
-            <button onclick="washPet()">🧼 Waschen</button>
-            <button onclick="playPet()">⚽ Spielen</button>
-            <button onclick="sleepPet()">💤 Schlafen</button>
-        </section>
+            <h3>🐾 Haustierpflege</h3>
 
-        <section class="shop-link">
-            <a href="shop.html">
-                <button>🛍️ Zum Shop</button>
-            </a>
+            <button onclick="feedPet()">
+                🍖 Füttern
+            </button>
+
+            <button onclick="washPet()">
+                🧼 Waschen
+            </button>
+
+            <button onclick="playPet()">
+                ⚽ Spielen
+            </button>
+
+            <button onclick="sleepPet()">
+                💤 Schlafen
+            </button>
+
         </section>
 
     </main>
 
-    <script src="home.js"></script>
+    <!-- JAVASCRIPT -->
+    <script type="module" src="home.js"></script>
 
 </body>
 </html>
