@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PET LIFE - Mein Haustier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🐾 PET LIFE</h1>
+    <div class="coins">🪙 <span id="coins">100</span> Coins</div>
+</header>
+
+<main>
+    <h2>Mein Haustierzimmer 🏡</h2>
+
+    <div class="pet-room">
+        <div id="pet">🐶</div>
+        <h2 id="petName">Dein Haustier</h2>
+        <p>Dein bester Freund wartet auf dich!</p>
+    </div>
+
+    <div class="stats">
+        <p>🍖 Hunger</p>
+        <progress id="hunger" max="100" value="80"></progress>
+
+        <p>❤️ Glücklichkeit</p>
+        <progress id="happiness" max="100" value="80"></progress>
+
+        <p>🧼 Sauberkeit</p>
+        <progress id="clean" max="100" value="80"></progress>
+
+        <p>⚡ Energie</p>
+        <progress id="energy" max="100" value="80"></progress>
+    </div>
+
+    <div class="actions">
+        <button onclick="feedPet()">🥕 Füttern</button>
+        <button onclick="washPet()">🛁 Waschen</button>
+        <button onclick="playPet()">🎾 Spielen</button>
+        <button onclick="sleepPet()">💤 Schlafen</button>
+    </div>
+</main>
+
+<script src="home.js"></script>
+</body>
+</html>
