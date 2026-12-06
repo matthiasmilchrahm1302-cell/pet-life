@@ -1,7 +1,7 @@
 
-/* =================================
-   PET LIFE – Gesamtes Design
-================================= */
+/* =====================================
+   PET LIFE – KOMPLETTES DESIGN
+===================================== */
 
 * {
     box-sizing: border-box;
@@ -38,8 +38,8 @@ header p {
 /* HAUPTBEREICH */
 
 .pet-room {
-    width: 90%;
-    max-width: 750px;
+    width: 92%;
+    max-width: 800px;
     margin: 30px auto;
     padding: 25px;
     background: #fffdf7;
@@ -49,7 +49,7 @@ header p {
 }
 
 h2 {
-    margin: 15px 0;
+    margin: 18px 0;
     font-size: 25px;
 }
 
@@ -86,6 +86,46 @@ input:focus {
 hr {
     margin: 25px 0;
     border: 1px solid #e8c58a;
+}
+
+/* OBERE SPIELLEISTE */
+
+.game-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.coin-display {
+    font-size: 22px;
+    font-weight: bold;
+    color: #d28a00;
+}
+
+.top-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.shop-button {
+    display: inline-block;
+    background: #ffbd45;
+    color: #573719;
+    padding: 14px 22px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 0 #d99529;
+    transition: 0.15s;
+}
+
+.shop-button:hover {
+    background: #ffcf6e;
+    transform: translateY(-2px);
 }
 
 /* HAUSTIERZIMMER */
@@ -188,7 +228,13 @@ progress::-moz-progress-bar {
     border-radius: 20px;
 }
 
-/* BUTTONS */
+/* PFLEGEBEREICH */
+
+.care-buttons {
+    margin: 25px auto;
+}
+
+/* ALLE BUTTONS */
 
 button {
     background: #ffbd45;
@@ -213,20 +259,6 @@ button:hover {
 button:active {
     transform: translateY(2px);
     box-shadow: 0 2px 0 #d99529;
-}
-
-/* PFLEGEBEREICH */
-
-.care-buttons {
-    margin: 25px auto;
-}
-
-.shop-link {
-    margin: 25px 0 10px;
-}
-
-.shop-link a {
-    text-decoration: none;
 }
 
 /* SHOP */
@@ -264,6 +296,7 @@ button:active {
 /* HANDY-ANSICHT */
 
 @media (max-width: 500px) {
+
     header h1 {
         font-size: 30px;
     }
@@ -282,7 +315,17 @@ button:active {
         height: 190px;
     }
 
-    button {
+    .game-topbar {
+        justify-content: center;
+    }
+
+    .top-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    button,
+    .shop-button {
         padding: 12px 16px;
         font-size: 14px;
     }
