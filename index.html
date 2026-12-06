@@ -4,13 +4,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PET LIFE – Starter-Tier</title>
+    <title>PET LIFE</title>
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        .site-header {
+            position: relative;
+            background: #ffda60;
+            padding: 25px 150px;
+            border-bottom: 5px solid #e8ad35;
+        }
+
+        .site-header h1 {
+            text-align: center;
+        }
+
+        .login-button {
+            position: absolute;
+            top: 50%;
+            right: 25px;
+            transform: translateY(-50%);
+            display: inline-block;
+            background: #fffdf7;
+            color: #70451f;
+            padding: 12px 22px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 0 #d99529;
+            z-index: 10;
+        }
+
+        .login-button:hover {
+            background: #fff0c7;
+        }
+
+        @media (max-width: 550px) {
+            .site-header {
+                padding: 20px 10px 75px;
+            }
+
+            .login-button {
+                top: auto;
+                bottom: 12px;
+                right: 50%;
+                transform: translateX(50%);
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-    <header style="position: relative;">
+    <!-- KOPFBEREICH -->
+    <header class="site-header">
         <h1>🐾 PET LIFE</h1>
 
         <a href="login.html" class="login-button">
@@ -18,34 +65,41 @@
         </a>
     </header>
 
+    <!-- STARTER-TIER AUSWAHL -->
     <main class="pet-room">
 
         <h2>Wähle dein Starter-Tier!</h2>
+
         <p>Wer soll dein neuer bester Freund werden?</p>
 
         <section class="animal-selection">
 
-            <div class="animal" onclick="selectAnimal('Hund','🐶')">
+            <div class="animal selected"
+                 onclick="selectAnimal('Hund','🐶')">
                 <span>🐶</span>
                 <h3>Hund</h3>
             </div>
 
-            <div class="animal" onclick="selectAnimal('Katze','🐱')">
+            <div class="animal"
+                 onclick="selectAnimal('Katze','🐱')">
                 <span>🐱</span>
                 <h3>Katze</h3>
             </div>
 
-            <div class="animal" onclick="selectAnimal('Hase','🐰')">
+            <div class="animal"
+                 onclick="selectAnimal('Hase','🐰')">
                 <span>🐰</span>
                 <h3>Hase</h3>
             </div>
 
-            <div class="animal" onclick="selectAnimal('Hamster','🐹')">
+            <div class="animal"
+                 onclick="selectAnimal('Hamster','🐹')">
                 <span>🐹</span>
                 <h3>Hamster</h3>
             </div>
 
-            <div class="animal" onclick="selectAnimal('Meerschweinchen','🐹')">
+            <div class="animal"
+                 onclick="selectAnimal('Meerschweinchen','🐹')">
                 <span>🐹</span>
                 <h3>Meerschweinchen</h3>
             </div>
