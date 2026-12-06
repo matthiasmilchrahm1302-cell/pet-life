@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PET LIFE – Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🐾 PET LIFE</h1>
+    <p>Willkommen in deiner Haustierwelt!</p>
+</header>
+
+<main class="pet-room">
+
+    <h2>🐶 Willkommen zurück!</h2>
+
+    <section>
+        <h3>Einloggen</h3>
+
+        <input
+            id="loginEmail"
+            type="email"
+            placeholder="Deine E-Mail"
+            autocomplete="email"
+        >
+
+        <input
+            id="loginPassword"
+            type="password"
+            placeholder="Dein Passwort"
+            autocomplete="current-password"
+        >
+
+        <button onclick="login()">Einloggen</button>
+    </section>
+
+    <hr>
+
+    <section>
+        <h3>Neues Konto erstellen</h3>
+
+        <input
+            id="registerEmail"
+            type="email"
+            placeholder="Deine E-Mail"
+            autocomplete="email"
+        >
+
+        <input
+            id="registerPassword"
+            type="password"
+            placeholder="Passwort (mindestens 6 Zeichen)"
+            autocomplete="new-password"
+        >
+
+        <button onclick="register()">Registrieren</button>
+    </section>
+
+    <p id="message"></p>
+
+</main>
+
+<script type="module" src="login.js"></script>
+
+</body>
+</html>
