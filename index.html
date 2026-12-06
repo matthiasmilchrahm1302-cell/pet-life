@@ -4,46 +4,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PET LIFE</title>
+    <title>PET LIFE – Starter-Tier</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-    <h1>🐾 PET LIFE</h1>
-</header>
+    <header style="position: relative;">
+        <h1>🐾 PET LIFE</h1>
 
-<main>
-    <h2>Wähle dein Starter-Tier!</h2>
-    <p>Wer soll dein neuer bester Freund werden?</p>
+        <a href="login.html" class="login-button">
+            Anmelden
+        </a>
+    </header>
 
-    <div class="animals">
-        <div class="animal" onclick="selectAnimal('Hund','🐶',this)">
-            <span>🐶</span><h3>Hund</h3>
-        </div>
+    <main class="pet-room">
 
-        <div class="animal" onclick="selectAnimal('Katze','🐱',this)">
-            <span>🐱</span><h3>Katze</h3>
-        </div>
+        <h2>Wähle dein Starter-Tier!</h2>
+        <p>Wer soll dein neuer bester Freund werden?</p>
 
-        <div class="animal" onclick="selectAnimal('Hase','🐰',this)">
-            <span>🐰</span><h3>Hase</h3>
-        </div>
+        <section class="animal-selection">
 
-        <div class="animal" onclick="selectAnimal('Hamster','🐹',this)">
-            <span>🐹</span><h3>Hamster</h3>
-        </div>
+            <div class="animal" onclick="selectAnimal('Hund','🐶')">
+                <span>🐶</span>
+                <h3>Hund</h3>
+            </div>
 
-        <div class="animal" onclick="selectAnimal('Meerschweinchen','🐹',this)">
-            <span>🐹</span><h3>Meerschweinchen</h3>
-        </div>
-    </div>
+            <div class="animal" onclick="selectAnimal('Katze','🐱')">
+                <span>🐱</span>
+                <h3>Katze</h3>
+            </div>
 
-    <h2 id="selected">Noch kein Tier ausgewählt</h2>
+            <div class="animal" onclick="selectAnimal('Hase','🐰')">
+                <span>🐰</span>
+                <h3>Hase</h3>
+            </div>
 
-    <button onclick="confirmAnimal()">Mein Tier auswählen ❤️</button>
-</main>
+            <div class="animal" onclick="selectAnimal('Hamster','🐹')">
+                <span>🐹</span>
+                <h3>Hamster</h3>
+            </div>
 
-<script src="script.js"></script>
+            <div class="animal" onclick="selectAnimal('Meerschweinchen','🐹')">
+                <span>🐹</span>
+                <h3>Meerschweinchen</h3>
+            </div>
+
+        </section>
+
+        <h2 id="selected">
+            🐶 Dein neuer Freund: Hund
+        </h2>
+
+        <button onclick="confirmAnimal()">
+            Mein Tier auswählen 💗
+        </button>
+
+    </main>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
