@@ -1,152 +1,224 @@
 
+/* PET LIFE – Design */
+
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
-    margin: 0;
-    background: #fffaf0;
-    font-family: "Comic Sans MS", cursive;
-    color: #292929;
+    font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+    background: #fff4dc;
+    color: #49372b;
     text-align: center;
+    min-height: 100vh;
 }
 
+/* Kopfbereich */
+
 header {
-    background: #ffe28a;
-    border-bottom: 3px solid #292929;
-    padding: 15px 25px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    background: #ffcf52;
+    padding: 25px 15px;
+    border-bottom: 5px solid #e8a82d;
 }
 
 header h1 {
-    margin: 0;
-    font-size: 32px;
-}
-
-.coins {
-    background: white;
-    padding: 10px 18px;
-    border: 2px solid #292929;
-    border-radius: 15px;
-}
-
-main {
-    padding: 35px 15px;
-}
-
-.animals {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 22px;
-    margin: 35px auto;
-    max-width: 950px;
-}
-
-.animal {
-    width: 155px;
-    background: white;
-    border: 3px solid #292929;
-    border-radius: 18px;
-    padding: 20px 10px;
-    cursor: pointer;
-    box-shadow: 4px 4px #292929;
-    transition: 0.2s;
-}
-
-.animal:hover {
-    transform: rotate(-3deg) scale(1.05);
-}
-
-.animal span {
-    font-size: 65px;
-}
-
-.animal.selected {
-    background: #ffe28a;
-    border-color: #e3a600;
-}
-
-.animal h3 {
+    font-size: 38px;
+    color: #70451f;
     margin-bottom: 5px;
 }
 
-small {
-    color: #666;
+header p {
+    font-size: 16px;
 }
 
-button {
-    background: #ffce52;
-    border: 3px solid #292929;
-    border-radius: 14px;
-    padding: 15px 28px;
-    font-size: 18px;
-    font-family: inherit;
-    cursor: pointer;
-    box-shadow: 3px 3px #292929;
-}
-
-button:hover {
-    transform: scale(1.05);
-}
+/* Hauptbereich */
 
 .pet-room {
-    background: white;
-    border: 3px solid #292929;
-    border-radius: 20px;
-    padding: 35px;
-    margin: 20px auto;
-    max-width: 500px;
+    width: 90%;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #fffdf7;
+    border: 4px solid #e8c58a;
+    border-radius: 25px;
+    box-shadow: 0 7px 0 #e8c58a;
 }
+
+h2 {
+    margin: 15px 0;
+    font-size: 25px;
+}
+
+h3 {
+    margin-bottom: 18px;
+}
+
+/* Haustierzimmer */
 
 .pet-container {
     position: relative;
-    display: inline-block;
-    font-size: 85px;
+    width: 100%;
+    max-width: 350px;
+    height: 280px;
+    margin: 20px auto;
+    background: #dff3ff;
+    border: 4px solid #9ccce8;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
 }
 
 #pet {
-    font-size: 90px;
+    font-size: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
 }
+
+.pet-image {
+    width: 220px;
+    height: 220px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+
+/* Kleidung */
 
 #clothing {
     position: absolute;
-    top: -25px;
+    top: 15px;
     left: 50%;
     transform: translateX(-50%);
-    font-size: 38px;
-    z-index: 2;
-    white-space: nowrap;
+    font-size: 45px;
+    pointer-events: none;
 }
 
+/* Münzen */
+
+#coins {
+    color: #d28a00;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+/* Statusanzeigen */
+
 .stats {
-    max-width: 400px;
-    margin: 25px auto;
+    margin: 30px auto;
+    padding: 20px;
+    background: #fff0c7;
+    border-radius: 20px;
+    max-width: 450px;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
     text-align: left;
+    margin: 15px 0;
+    gap: 7px;
+}
+
+.stat label {
+    font-weight: bold;
+    font-size: 16px;
 }
 
 progress {
     width: 100%;
-    height: 20px;
-    accent-color: #ffc943;
+    height: 22px;
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #ead9b9;
 }
 
-.actions {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-    margin: 25px;
+progress::-webkit-progress-bar {
+    background: #ead9b9;
+    border-radius: 20px;
 }
 
-@media(max-width: 500px) {
+progress::-webkit-progress-value {
+    background: #72c77a;
+    border-radius: 20px;
+}
+
+progress::-moz-progress-bar {
+    background: #72c77a;
+    border-radius: 20px;
+}
+
+/* Buttons */
+
+button {
+    background: #ffbd45;
+    color: #573719;
+    border: none;
+    border-radius: 15px;
+    padding: 14px 22px;
+    margin: 7px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #d99529;
+    transition: 0.15s;
+}
+
+button:hover {
+    background: #ffcf6e;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #d99529;
+}
+
+/* Pflegebereich */
+
+.care-buttons {
+    margin: 25px auto;
+}
+
+.shop-link {
+    margin: 25px 0 10px;
+}
+
+.shop-link a {
+    text-decoration: none;
+}
+
+/* Handy-Ansicht */
+
+@media (max-width: 500px) {
     header h1 {
-        font-size: 24px;
+        font-size: 30px;
     }
 
-    .animal {
-        width: 130px;
+    .pet-room {
+        width: 94%;
+        padding: 15px;
+    }
+
+    .pet-container {
+        height: 240px;
+    }
+
+    .pet-image {
+        width: 190px;
+        height: 190px;
+    }
+
+    button {
+        padding: 12px 16px;
+        font-size: 14px;
     }
 }
