@@ -9,53 +9,41 @@
 </head>
 <body>
 
-    <header>
-        <h1>🐾 PET LIFE</h1>
-        <div class="coins">🪙 <span id="coins">100</span> Coins</div>
-    </header>
+<header>
+    <h1>🐾 PET LIFE</h1>
+</header>
 
-    <main>
-        <h2>Wähle dein Starter-Tier!</h2>
-        <p>Dein neues Abenteuer beginnt mit einem Freund.</p>
+<main>
+    <h2>Wähle dein Starter-Tier!</h2>
+    <p>Wer soll dein neuer bester Freund werden?</p>
 
-        <div class="animals">
-            <div class="animal" onclick="selectAnimal('Hund','🐶',this)">
-                <span>🐶</span>
-                <h3>Hund</h3>
-                <small>Treuer Freund</small>
-            </div>
-
-            <div class="animal" onclick="selectAnimal('Katze','🐱',this)">
-                <span>🐱</span>
-                <h3>Katze</h3>
-                <small>Verspielter Freund</small>
-            </div>
-
-            <div class="animal" onclick="selectAnimal('Hase','🐰',this)">
-                <span>🐰</span>
-                <h3>Hase</h3>
-                <small>Kleiner Hüpfer</small>
-            </div>
-
-            <div class="animal" onclick="selectAnimal('Hamster','🐹',this)">
-                <span>🐹</span>
-                <h3>Hamster</h3>
-                <small>Kleiner Entdecker</small>
-            </div>
-
-            <div class="animal" onclick="selectAnimal('Meerschweinchen','🐹',this)">
-                <span>🐹</span>
-                <h3>Meerschweinchen</h3>
-                <small>Netter Kuschelfreund</small>
-            </div>
+    <div class="animals">
+        <div class="animal" onclick="selectAnimal('Hund','🐶',this)">
+            <span>🐶</span><h3>Hund</h3>
         </div>
 
-        <div class="selection">
-            <h2 id="selected">Noch kein Tier ausgewählt</h2>
-            <button onclick="confirmAnimal()">Mein Tier auswählen ❤️</button>
+        <div class="animal" onclick="selectAnimal('Katze','🐱',this)">
+            <span>🐱</span><h3>Katze</h3>
         </div>
-    </main>
 
-    <script src="script.js"></script>
+        <div class="animal" onclick="selectAnimal('Hase','🐰',this)">
+            <span>🐰</span><h3>Hase</h3>
+        </div>
+
+        <div class="animal" onclick="selectAnimal('Hamster','🐹',this)">
+            <span>🐹</span><h3>Hamster</h3>
+        </div>
+
+        <div class="animal" onclick="selectAnimal('Meerschweinchen','🐹',this)">
+            <span>🐹</span><h3>Meerschweinchen</h3>
+        </div>
+    </div>
+
+    <h2 id="selected">Noch kein Tier ausgewählt</h2>
+
+    <button onclick="confirmAnimal()">Mein Tier auswählen ❤️</button>
+</main>
+
+<script src="script.js"></script>
 </body>
 </html>
