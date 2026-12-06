@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PET LIFE - Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>👕 PET LIFE SHOP</h1>
+    <div class="coins">🪙 <span id="coins">100</span> Coins</div>
+</header>
+
+<main>
+    <h2>Dein Haustier</h2>
+
+    <div class="pet-room">
+        <div class="pet-container">
+            <div id="clothing"></div>
+            <div id="pet">🐶</div>
+        </div>
+        <h2 id="petName">Dein Tier</h2>
+    </div>
+
+    <h2>Kleidung kaufen</h2>
+
+    <div class="animals">
+        <div class="animal">
+            <span>🎩</span>
+            <h3>Zylinder</h3>
+            <p>30 Coins</p>
+            <button onclick="buyItem('🎩',30)">Kaufen</button>
+        </div>
+
+        <div class="animal">
+            <span>👓</span>
+            <h3>Brille</h3>
+            <p>20 Coins</p>
+            <button onclick="buyItem('👓',20)">Kaufen</button>
+        </div>
+
+        <div class="animal">
+            <span>👕</span>
+            <h3>Pullover</h3>
+            <p>40 Coins</p>
+            <button onclick="buyItem('👕',40)">Kaufen</button>
+        </div>
+
+        <div class="animal">
+            <span>🎀</span>
+            <h3>Schleife</h3>
+            <p>15 Coins</p>
+            <button onclick="buyItem('🎀',15)">Kaufen</button>
+        </div>
+    </div>
+
+    <h2>Mein Kleiderschrank</h2>
+    <div id="wardrobe" class="animals"></div>
+
+    <button onclick="window.location.href='home.html'">
+        Zurück zum Haustierzimmer
+    </button>
+</main>
+
+<script src="shop.js"></script>
+</body>
+</html>
